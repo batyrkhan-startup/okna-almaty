@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "okna-almaty", "runtimeExecutable": "node", "runtimeArgs": ["build/serve.js"], "port": 5290 }
+  ]
+}
